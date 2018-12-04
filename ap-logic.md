@@ -1,7 +1,7 @@
-#Clearing Cookies
+# Clearing Cookies
 If you are trying to use the AP Logic system and get an error saying "Request too long" follow these steps to continue.
 
-###OPEN A WINDOW TO http://office.gradepotential.com
+### OPEN A WINDOW TO http://office.gradepotential.com
 Then
 
 1. Open the [Chrome Dev Tools](https://developers.google.com/web/tools/iterate/inspect-styles/shortcuts#accessing-devtools) window by hitting `F12` on the top of your keyboard
